@@ -1,0 +1,178 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3          /* stand-in rows with the methadone-clinic columns the script reads */
+4          libname final ".";
+NOTE: Libref FINAL was successfully assigned as follows:
+      Engine:        PARQUET
+      Physical Name: /tmp/work/r_76d947926af24bbf8b6a256fa0df22e0
+5          data final.Q4;
+6          do i=1 to 90;
+7            Days_survival=30+mod(i*47,700);
+8            Status=(mod(i,3)>0);
+9            dose=40+mod(i*7,50);
+10           clinic=1+mod(i,2);
+11           prison=mod(i*5,2);
+12           output;
+13         end;
+14         drop i;
+15         run;
+
+NOTE: The data set FINAL.Q4 has 90 observations and 5 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+16
+17         /* add new column dose_cat in dataset */
+18
+19         data final.Q4;
+20         set final.Q4;
+21         if dose>=70 then dose_cat="heavy";
+22         else dose_cat="light";
+23         run;
+
+NOTE: There were 90 observations read from the data set FINAL.Q4.
+NOTE: The data set FINAL.Q4 has 90 observations and 6 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+24
+25         /* Comparing survival curves between heavy dose and light dose */
+26         ods rtf;
+NOTE: ODS RTF: no FILE=/BODY= given; defaulting output to sasrtf.rtf.
+27         ods graphics on;
+NOTE: ODS Graphics is ON (format=SVG).
+28         proc lifetest data=final.Q4 method=km plots=(s) ;
+29         time Days_survival*Status(0);
+30         strata dose_cat;
+31         run;
+NOTE: PROCEDURE LIFETEST used (Total process time):
+      real time           0.19 seconds
+      cpu time            0.17 seconds
+      
+
+32         ods graphics off;
+NOTE: ODS Graphics is OFF.
+33         ods rtf close;
+NOTE: ODS RTF: wrote report to /tmp/work/r_76d947926af24bbf8b6a256fa0df22e0/sasrtf.rtf.
+34
+35
+36         /* 4d. Draw two separate survival curves for heroin addicts who have a prison record and those who did not have prison record separately.  Do heroin addicts who never has prison record survive longer than those who did? (using formal test to assess this hypothesis)*/
+37
+38         ods rtf;
+NOTE: ODS RTF: no FILE=/BODY= given; defaulting output to sasrtf.rtf.
+39         ods graphics on;
+NOTE: ODS Graphics is ON (format=SVG).
+40         proc lifetest data=final.Q4 method=km plots=(s) ;
+41         time Days_survival*Status(0);
+42         strata prison;
+43         run;
+NOTE: PROCEDURE LIFETEST used (Total process time):
+      real time           0.13 seconds
+      cpu time            0.13 seconds
+      
+
+44         ods graphics off;
+NOTE: ODS Graphics is OFF.
+45         ods rtf close;
+NOTE: ODS RTF: wrote report to /tmp/work/r_76d947926af24bbf8b6a256fa0df22e0/sasrtf.rtf.
+46
+47
+48         /* 4e. Draw the survival curve for heroin addicts in clinic 1 and in clinic 2 separately.  Is there any difference in survival time of heroin addicts between these two clinics? (using formal test to assess this hypothesis) */
+49
+50         ods rtf;
+NOTE: ODS RTF: no FILE=/BODY= given; defaulting output to sasrtf.rtf.
+51         ods graphics on;
+NOTE: ODS Graphics is ON (format=SVG).
+52         proc lifetest data=final.Q4 method=km plots=(s) ;
+53         time Days_survival*Status(0);
+54         strata clinic;
+55         run;
+NOTE: PROCEDURE LIFETEST used (Total process time):
+      real time           0.13 seconds
+      cpu time            0.13 seconds
+      
+
+56         ods graphics off;
+NOTE: ODS Graphics is OFF.
+57         ods rtf close;
+NOTE: ODS RTF: wrote report to /tmp/work/r_76d947926af24bbf8b6a256fa0df22e0/sasrtf.rtf.
+58
+59
+60         /* 4f.  Using formal hypothesis test, assess the effect of each variable �methadone dose� and �clinic� on hazard rate for heroin addicts. Use formal hypothesis test to assess the model fitting. */
+61
+62         ods rtf;
+NOTE: ODS RTF: no FILE=/BODY= given; defaulting output to sasrtf.rtf.
+63         proc phreg data=final.Q4;
+64         model Days_survival*Status(0)= dose clinic / ties=exact;
+65         run;
+NOTE: PROCEDURE PHREG used (Total process time):
+      real time           0.02 seconds
+      cpu time            0.02 seconds
+      
+
+66         ods rtf close;
+NOTE: ODS RTF: wrote report to /tmp/work/r_76d947926af24bbf8b6a256fa0df22e0/sasrtf.rtf.
+67
+68
+69         /* 4g.  Is the effect of methadone dose on survival time dependent on the choice of clinic? (use formal hypothesis test to assess)*/
+70
+71         ods rtf;
+NOTE: ODS RTF: no FILE=/BODY= given; defaulting output to sasrtf.rtf.
+72         proc phreg data=final.Q4;
+73         model Days_survival*Status(0)= dose clinic dose*clinic / ties=exact;
+74         run;
+NOTE: PROCEDURE PHREG used (Total process time):
+      real time           0.03 seconds
+      cpu time            0.03 seconds
+      
+
+75         ods rtf close;
+NOTE: ODS RTF: wrote report to /tmp/work/r_76d947926af24bbf8b6a256fa0df22e0/sasrtf.rtf.
+76
+77
+78         /* 4h. Make formal hypothesis test to compare the model survival ~ clinic + dose + prison with model survival ~ clinic + dose*/
+79
+80         ods rtf;
+NOTE: ODS RTF: no FILE=/BODY= given; defaulting output to sasrtf.rtf.
+81         proc phreg data=final.Q4;
+82         model Days_survival*Status(0)= dose clinic / ties=exact;
+83         run;
+NOTE: PROCEDURE PHREG used (Total process time):
+      real time           0.02 seconds
+      cpu time            0.02 seconds
+      
+
+84         proc phreg data=final.Q4;
+85         model Days_survival*Status(0)= dose clinic prison / ties=exact;
+86         run;
+NOTE: PROCEDURE PHREG used (Total process time):
+      real time           0.02 seconds
+      cpu time            0.02 seconds
+      
+
+87         data pval;
+88         pval=1-CDF('CHISQ',3.773,1);
+89         run;
+
+NOTE: The data set WORK.PVAL has 1 observations and 1 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+90         proc print data=pval;
+91         run;
+
+NOTE: There were 1 observations read from the data set WORK.PVAL.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+92         ods rtf close;
+NOTE: ODS RTF: wrote report to /tmp/work/r_76d947926af24bbf8b6a256fa0df22e0/sasrtf.rtf.

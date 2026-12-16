@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-16T10:07:46.349201Z",
+  "_captured_run_id": "r_76d947926af24bbf8b6a256fa0df22e0",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROCEDURE LIFETEST",
+    "NOTE: PROCEDURE PHREG",
+    "NOTE: PROCEDURE PRINT"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

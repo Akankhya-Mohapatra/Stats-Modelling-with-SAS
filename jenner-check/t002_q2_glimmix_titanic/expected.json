@@ -1,0 +1,17 @@
+{
+  "_captured_at": "2026-12-16T10:07:49.795249Z",
+  "_captured_run_id": "r_d90d2d6ddb3a4403b28fb0a0e41b63d8",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROCEDURE GLIMMIX"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
