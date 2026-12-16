@@ -1,0 +1,113 @@
+                                                   The Jenner System            10:07 Wednesday, December 16, 2026     1
+
+                                                 The GLIMMIX Procedure
+                                                   Model Information              
+
+                                     Data Set                   FINAL.Q2          
+                                     Response Variable          survived          
+                                     Response Distribution      Binary            
+                                     Link Function              Logit             
+                                     Variance Function          Default           
+                                     Variance Matrix            Diagonal          
+                                     Estimation Technique       Maximum Likelihood
+                                     Degrees of Freedom Method  Residual          
+
+                                                Class Level Information    
+
+                                            Class       Levels  Values     
+                                            --------  --------  -----------
+                                            sex              2  female male
+                                            embarked         3  Q S C      
+                                            pclass           3  1 2 3      
+
+                                         Number of Observations Read        81
+                                         Number of Observations Used        81
+
+                                                    Response Profile            
+
+                                        Ordered Value  survived  Total Frequency
+                                        -------------  --------  ---------------
+                                                    1  0                      48
+                                                    2  1                      33
+
+                          The GLIMMIX procedure is modeling the probability that survived='1'.
+
+                                                       Dimensions           
+
+                                            Columns in X                  11
+                                            Columns in Z                   0
+                                            Subjects (Blocks in V)         1
+                                            Max Obs per Subject           81
+
+                                                Optimization Information         
+
+                                       Optimization Technique      Newton-Raphson
+                                       Parameters in Optimization               6
+                                       Lower Boundaries                         0
+                                       Upper Boundaries                         0
+                                       Fixed Effects                 Not Profiled
+
+                                                   Iteration History                          
+
+                                                               Objective                   Max
+                          Iteration  Restarts  Evaluations      Function      Change  Gradient
+                          ---------  --------  -----------  ------------  ----------  --------
+                                  0         0            2  51.229854599           .   159.974
+                                  1         0            1  49.702933167  1.52692143  16.14123
+                                  2         0            1  49.687664443  0.01526872  0.233227
+                                  3         0            1  49.687659972  0.00000447   0.00006
+                                  4         0            1  49.687659972  0.00000000         0
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+
+                                                     Fit Statistics          
+
+                                           -2 Log Likelihood            99.38
+                                           AIC  (smaller is better)    111.38
+                                           AICC (smaller is better)    112.51
+                                           BIC  (smaller is better)    125.74
+                                           CAIC (smaller is better)    131.74
+                                           HQIC (smaller is better)    117.14
+                                           Pearson Chi-Square           81.19
+                                           Pearson Chi-Square / DF       1.08
+
+                                                  Parameter Estimates                                      
+
+            Effect     sex       embarked  pclass    Estimate  Standard Error        DF   t Value  Pr > |t|
+            ---------  --------  --------  --------  --------  --------------  --------  --------  --------
+            Intercept                                 -1.9768          0.9835        75     -2.01    0.0480
+            pclass                         1          0.04110          0.7222        75      0.06    0.9548
+            pclass                         2          -0.2315          0.5963        75     -0.39    0.6989
+            pclass                         3                0               .         .         .         .
+            sex        female                          1.3652          0.4842        75      2.82    0.0061
+            sex        male                                 0               .         .         .         .
+            age                                       0.02046         0.01893        75      1.08    0.2833
+            fare                                     0.003333         0.01090        75      0.31    0.7607
+            embarked             Q                          0               .         .         .         .
+            embarked             S                          0               .         .         .         .
+            embarked             C                          0               .         .         .         .
+
+                                            Type III Tests of Fixed Effects         
+
+                                    Effect      Num DF    Den DF   F Value    Pr > F
+                                    --------  --------  --------  --------  --------
+                                    pclass           0        75         .         .
+                                    sex              1        75      7.95    0.0061
+                                    age              1        75      1.17    0.2833
+                                    fare             1        75      0.09    0.7607
+                                    embarked         0        75         .         .
+
+                                                sex Least Squares Means                                    
+
+             sex       Estimate  Standard Error        DF   t Value  Pr > |t|     Alpha     Lower     Upper
+             --------  --------  --------------  --------  --------  --------  --------  --------  --------
+             female      0.3375          0.3425        75      0.99    0.3277      0.05   -0.3449    1.0198
+             male       -1.0278          0.3415        75     -3.01    0.0036      0.05   -1.7081   -0.3474
+
+                                         Differences of sex Least Squares Means                                 
+
+        sex       _sex      Estimate  Standard Error        DF   t Value  Pr > |t|     Alpha     Lower     Upper
+        --------  --------  --------  --------------  --------  --------  --------  --------  --------  --------
+        female    male        1.3652          0.4842        75      2.82    0.0061      0.05    0.4007    2.3298
+

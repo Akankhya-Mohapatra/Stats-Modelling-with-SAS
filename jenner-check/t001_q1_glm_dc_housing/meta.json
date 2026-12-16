@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_q1_glm_dc_housing",
+  "source_file": "Q1.sas",
+  "source_blob_sha": "807597481412bf134969a449dd6d735c6a4b5fa3",
+  "source_commit": "81a39ecf815a9307620e77ee5d7a4509539019d9",
+  "notes": "whole script (Q1.sas); stand-in rows for the DC housing table"
+}

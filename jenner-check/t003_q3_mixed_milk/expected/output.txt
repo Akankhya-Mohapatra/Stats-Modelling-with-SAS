@@ -1,0 +1,800 @@
+                                                   The Jenner System            10:07 Wednesday, December 16, 2026     1
+
+                                                  The Mixed Procedure
+                                                   Model Information              
+
+                                      Data Set                           WORK.TEMP
+                                      Dependent Variable                   protein
+                                      Covariance Structure       Compound Symmetry
+                                      Subject Effect                           cow
+                                      Estimation Method                       REML
+                                      Residual Variance Method             Profile
+                                      Fixed Effects SE Method          Model-Based
+                                      Degrees of Freedom Method     Between-Within
+
+                                                Class Level Information            
+
+                                     Class       Levels  Values                    
+                                     --------  --------  --------------------------
+                                     cow             12  1 2 3 4 5 6 7 8 9 10 11 12
+                                     diet             3  1 3 2                     
+                                     weekcat          6  1 2 3 4 5 6               
+
+                                                      Dimensions           
+
+                                            Covariance Parameters         2
+                                            Columns in X                  5
+                                            Columns in Z                  0
+                                            Subjects                     12
+                                            Max Obs per Subject           6
+
+                                                Number of Observations          
+
+                                       Number of Observations Read            72
+                                       Number of Observations Used            72
+                                       Number of Observations Not Used         0
+
+                                                   Iteration History                 
+
+                                  Iteration  Evaluations  -2 Res Log Like   Criterion
+                                  ---------  -----------  ---------------  ----------
+                                          0            1     -74.85947296            
+                                          1            1    -155.74719727  0.00000000
+
+                                               Convergence criteria met.
+
+
+                                             Covariance Parameter Estimates                 
+
+                            Cov Parm  Subject   Estimate  Standard Error   Z Value      Pr Z
+                            --------  --------  --------  --------------  --------  --------
+                            CS        cow        0.01592        0.007743      2.06    0.0397
+                            Residual            0.003000        0.000552      5.43    <.0001
+
+                                              Estimated R Matrix for cow 1                    
+
+                               Row      Col1      Col2      Col3      Col4      Col5      Col6
+                          --------  --------  --------  --------  --------  --------  --------
+                                 1   0.01892   0.01592   0.01592   0.01592   0.01592   0.01592
+                                 2   0.01592   0.01892   0.01592   0.01592   0.01592   0.01592
+                                 3   0.01592   0.01592   0.01892   0.01592   0.01592   0.01592
+                                 4   0.01592   0.01592   0.01592   0.01892   0.01592   0.01592
+                                 5   0.01592   0.01592   0.01592   0.01592   0.01892   0.01592
+                                 6   0.01592   0.01592   0.01592   0.01592   0.01592   0.01892
+
+                                        Estimated R Correlation Matrix for cow 1              
+
+                               Row      Col1      Col2      Col3      Col4      Col5      Col6
+                          --------  --------  --------  --------  --------  --------  --------
+                                 1    1.0000    0.8415    0.8415    0.8415    0.8415    0.8415
+                                 2    0.8415    1.0000    0.8415    0.8415    0.8415    0.8415
+                                 3    0.8415    0.8415    1.0000    0.8415    0.8415    0.8415
+                                 4    0.8415    0.8415    0.8415    1.0000    0.8415    0.8415
+                                 5    0.8415    0.8415    0.8415    0.8415    1.0000    0.8415
+                                 6    0.8415    0.8415    0.8415    0.8415    0.8415    1.0000
+
+                                                     Fit Statistics          
+
+                                           -2 Res Log Likelihood       -155.7
+                                           AIC (Smaller is Better)     -151.7
+                                           AICC (Smaller is Better)    -151.6
+                                           BIC (Smaller is Better)     -150.8
+
+                                            Null Model Likelihood Ratio Test
+
+                                                  DF  Chi-Square  Pr > ChiSq
+                                            --------  ----------  ----------
+                                                   1       80.89      <.0001
+
+                                              Solution for Fixed Effects                                        
+
+       Effect     diet      Estimate  Standard Error        DF   t Value  Pr > |t|     Alpha     Lower     Upper
+       ---------  --------  --------  --------------  --------  --------  --------  --------  --------  --------
+       Intercept              3.5882         0.06543         9     54.84    <.0001      0.05    3.4402    3.7362
+       diet       1         -0.08680         0.09062         9     -0.96    0.3632      0.05   -0.2918    0.1182
+       diet       3          0.04889         0.09062         9      0.54    0.6026      0.05   -0.1561    0.2539
+       diet       2                0               .         .         .         .         .         .         .
+       week                 -0.03068        0.003779        59     -8.12    <.0001      0.05  -0.03824  -0.02312
+
+                                             Type 3 Tests of Fixed Effects          
+
+                                    Effect      Num DF    Den DF   F Value    Pr > F
+                                    --------  --------  --------  --------  --------
+                                    diet             2         9      1.15    0.3591
+                                    week             1        59     65.90    <.0001
+
+                                                   The Jenner System            10:07 Wednesday, December 16, 2026     2
+
+                                                  The Mixed Procedure
+                                                   Model Information            
+
+                                       Data Set                        WORK.TEMP
+                                       Dependent Variable                protein
+                                       Covariance Structure         Unstructured
+                                       Subject Effect                        cow
+                                       Estimation Method                    REML
+                                       Residual Variance Method             None
+                                       Fixed Effects SE Method       Model-Based
+                                       Degrees of Freedom Method  Between-Within
+
+                                                Class Level Information            
+
+                                     Class       Levels  Values                    
+                                     --------  --------  --------------------------
+                                     cow             12  1 2 3 4 5 6 7 8 9 10 11 12
+                                     diet             3  1 3 2                     
+                                     weekcat          6  1 2 3 4 5 6               
+
+                                                      Dimensions           
+
+                                            Covariance Parameters        21
+                                            Columns in X                  5
+                                            Columns in Z                  0
+                                            Subjects                     12
+                                            Max Obs per Subject           6
+
+                                                Number of Observations          
+
+                                       Number of Observations Read            72
+                                       Number of Observations Used            72
+                                       Number of Observations Not Used         0
+
+                                                   Iteration History                 
+
+                                  Iteration  Evaluations  -2 Res Log Like   Criterion
+                                  ---------  -----------  ---------------  ----------
+                                          0            1     -74.85947296            
+                                          1            5    -181.09742807  0.00830375
+                                          2            1    -182.67473625  0.00301979
+                                          3            1    -183.25928859  0.00100685
+                                          4            1    -183.44614618  0.00018397
+                                          5            1    -183.47815051  0.00000978
+                                          6            1    -183.47971709  0.00000004
+                                          7            1    -183.47972266  0.00000000
+
+                                               Convergence criteria met.
+
+
+                                             Covariance Parameter Estimates                 
+
+                            Cov Parm  Subject   Estimate  Standard Error   Z Value      Pr Z
+                            --------  --------  --------  --------------  --------  --------
+                            UN(1,1)   cow        0.02787         0.01488      1.87    0.0305
+                            UN(2,1)   cow        0.02547         0.01457      1.75    0.0804
+                            UN(2,2)   cow        0.02535         0.01463      1.73    0.0416
+                            UN(3,1)   cow        0.02107         0.01389      1.52    0.1293
+                            UN(3,2)   cow        0.02060         0.01395      1.48    0.1396
+                            UN(3,3)   cow        0.02289         0.01421      1.61    0.0536
+                            UN(4,1)   cow        0.02400         0.01457      1.65    0.0995
+                            UN(4,2)   cow        0.02342         0.01455      1.61    0.1077
+                            UN(4,3)   cow        0.02339         0.01448      1.61    0.1063
+                            UN(4,4)   cow        0.02790         0.01540      1.81    0.0351
+                            UN(5,1)   cow        0.03021         0.01744      1.73    0.0833
+                            UN(5,2)   cow        0.02969         0.01741      1.71    0.0881
+                            UN(5,3)   cow        0.02747         0.01701      1.62    0.1063
+                            UN(5,4)   cow        0.03023         0.01772      1.71    0.0881
+                            UN(5,5)   cow        0.03722         0.02083      1.79    0.0370
+                            UN(6,1)   cow        0.02572         0.01441      1.78    0.0744
+                            UN(6,2)   cow        0.02512         0.01437      1.75    0.0806
+                            UN(6,3)   cow        0.02033         0.01365      1.49    0.1363
+                            UN(6,4)   cow        0.02314         0.01432      1.62    0.1062
+                            UN(6,5)   cow        0.02892         0.01713      1.69    0.0914
+                            UN(6,6)   cow        0.02813         0.01470      1.91    0.0278
+
+                                              Estimated R Matrix for cow 1                    
+
+                               Row      Col1      Col2      Col3      Col4      Col5      Col6
+                          --------  --------  --------  --------  --------  --------  --------
+                                 1   0.02787   0.02547   0.02107   0.02400   0.03021   0.02572
+                                 2   0.02547   0.02535   0.02060   0.02342   0.02969   0.02512
+                                 3   0.02107   0.02060   0.02289   0.02339   0.02747   0.02033
+                                 4   0.02400   0.02342   0.02339   0.02790   0.03023   0.02314
+                                 5   0.03021   0.02969   0.02747   0.03023   0.03722   0.02892
+                                 6   0.02572   0.02512   0.02033   0.02314   0.02892   0.02813
+
+                                        Estimated R Correlation Matrix for cow 1              
+
+                               Row      Col1      Col2      Col3      Col4      Col5      Col6
+                          --------  --------  --------  --------  --------  --------  --------
+                                 1    1.0000    0.9579    0.8343    0.8609    0.9380    0.9185
+                                 2    0.9579    1.0000    0.8553    0.8805    0.9666    0.9406
+                                 3    0.8343    0.8553    1.0000    0.9258    0.9413    0.8013
+                                 4    0.8609    0.8805    0.9258    1.0000    0.9381    0.8260
+                                 5    0.9380    0.9666    0.9413    0.9381    1.0000    0.8937
+                                 6    0.9185    0.9406    0.8013    0.8260    0.8937    1.0000
+
+                                                     Fit Statistics          
+
+                                           -2 Res Log Likelihood       -183.5
+                                           AIC (Smaller is Better)     -141.5
+                                           AICC (Smaller is Better)    -121.4
+                                           BIC (Smaller is Better)     -131.3
+
+                                            Null Model Likelihood Ratio Test
+
+                                                  DF  Chi-Square  Pr > ChiSq
+                                            --------  ----------  ----------
+                                                  20      108.62      <.0001
+
+                                              Solution for Fixed Effects                                        
+
+       Effect     diet      Estimate  Standard Error        DF   t Value  Pr > |t|     Alpha     Lower     Upper
+       ---------  --------  --------  --------------  --------  --------  --------  --------  --------  --------
+       Intercept              3.5298         0.04011         9     87.99    <.0001      0.05    3.4391    3.6206
+       diet       1          -0.1507         0.05136         9     -2.93    0.0166      0.05   -0.2669  -0.03452
+       diet       3           0.2342         0.05136         9      4.56    0.0014      0.05    0.1180    0.3503
+       diet       2                0               .         .         .         .         .         .         .
+       week                 -0.03018        0.002603         9    -11.59    <.0001      0.05  -0.03606  -0.02429
+
+                                             Type 3 Tests of Fixed Effects          
+
+                                    Effect      Num DF    Den DF   F Value    Pr > F
+                                    --------  --------  --------  --------  --------
+                                    diet             2         9     28.52    0.0001
+                                    week             1         9    134.44    <.0001
+
+                                                   The Jenner System            10:07 Wednesday, December 16, 2026     3
+
+                                                  The Mixed Procedure
+                                                   Model Information              
+
+                                      Data Set                           WORK.TEMP
+                                      Dependent Variable                   protein
+                                      Covariance Structure       Compound Symmetry
+                                      Subject Effect                           cow
+                                      Estimation Method                       REML
+                                      Residual Variance Method             Profile
+                                      Fixed Effects SE Method          Model-Based
+                                      Degrees of Freedom Method     Between-Within
+
+                                                Class Level Information            
+
+                                     Class       Levels  Values                    
+                                     --------  --------  --------------------------
+                                     cow             12  1 2 3 4 5 6 7 8 9 10 11 12
+                                     diet             3  1 3 2                     
+                                     weekcat          6  1 2 3 4 5 6               
+
+                                                      Dimensions           
+
+                                            Covariance Parameters         2
+                                            Columns in X                  5
+                                            Columns in Z                  0
+                                            Subjects                     12
+                                            Max Obs per Subject           6
+
+                                                Number of Observations          
+
+                                       Number of Observations Read            72
+                                       Number of Observations Used            72
+                                       Number of Observations Not Used         0
+
+                                                   Iteration History                 
+
+                                  Iteration  Evaluations  -2 Res Log Like   Criterion
+                                  ---------  -----------  ---------------  ----------
+                                          0            1     -74.85947296            
+                                          1            1    -155.74719727  0.00000000
+
+                                               Convergence criteria met.
+
+
+                                             Covariance Parameter Estimates                 
+
+                            Cov Parm  Subject   Estimate  Standard Error   Z Value      Pr Z
+                            --------  --------  --------  --------------  --------  --------
+                            CS        cow        0.01592        0.007743      2.06    0.0397
+                            Residual            0.003000        0.000552      5.43    <.0001
+
+                                              Estimated R Matrix for cow 1                    
+
+                               Row      Col1      Col2      Col3      Col4      Col5      Col6
+                          --------  --------  --------  --------  --------  --------  --------
+                                 1   0.01892   0.01592   0.01592   0.01592   0.01592   0.01592
+                                 2   0.01592   0.01892   0.01592   0.01592   0.01592   0.01592
+                                 3   0.01592   0.01592   0.01892   0.01592   0.01592   0.01592
+                                 4   0.01592   0.01592   0.01592   0.01892   0.01592   0.01592
+                                 5   0.01592   0.01592   0.01592   0.01592   0.01892   0.01592
+                                 6   0.01592   0.01592   0.01592   0.01592   0.01592   0.01892
+
+                                        Estimated R Correlation Matrix for cow 1              
+
+                               Row      Col1      Col2      Col3      Col4      Col5      Col6
+                          --------  --------  --------  --------  --------  --------  --------
+                                 1    1.0000    0.8415    0.8415    0.8415    0.8415    0.8415
+                                 2    0.8415    1.0000    0.8415    0.8415    0.8415    0.8415
+                                 3    0.8415    0.8415    1.0000    0.8415    0.8415    0.8415
+                                 4    0.8415    0.8415    0.8415    1.0000    0.8415    0.8415
+                                 5    0.8415    0.8415    0.8415    0.8415    1.0000    0.8415
+                                 6    0.8415    0.8415    0.8415    0.8415    0.8415    1.0000
+
+                                                     Fit Statistics          
+
+                                           -2 Res Log Likelihood       -155.7
+                                           AIC (Smaller is Better)     -151.7
+                                           AICC (Smaller is Better)    -151.6
+                                           BIC (Smaller is Better)     -150.8
+
+                                            Null Model Likelihood Ratio Test
+
+                                                  DF  Chi-Square  Pr > ChiSq
+                                            --------  ----------  ----------
+                                                   1       80.89      <.0001
+
+                                              Solution for Fixed Effects                                        
+
+       Effect     diet      Estimate  Standard Error        DF   t Value  Pr > |t|     Alpha     Lower     Upper
+       ---------  --------  --------  --------------  --------  --------  --------  --------  --------  --------
+       Intercept              3.5882         0.06543         9     54.84    <.0001      0.05    3.4402    3.7362
+       diet       1         -0.08680         0.09062         9     -0.96    0.3632      0.05   -0.2918    0.1182
+       diet       3          0.04889         0.09062         9      0.54    0.6026      0.05   -0.1561    0.2539
+       diet       2                0               .         .         .         .         .         .         .
+       week                 -0.03068        0.003779        59     -8.12    <.0001      0.05  -0.03824  -0.02312
+
+                                             Type 3 Tests of Fixed Effects          
+
+                                    Effect      Num DF    Den DF   F Value    Pr > F
+                                    --------  --------  --------  --------  --------
+                                    diet             2         9      1.15    0.3591
+                                    week             1        59     65.90    <.0001
+
+                                                   The Jenner System            10:07 Wednesday, December 16, 2026     4
+
+                                                  The Mixed Procedure
+                                                   Model Information            
+
+                                       Data Set                        WORK.TEMP
+                                       Dependent Variable                protein
+                                       Covariance Structure       Autoregressive
+                                       Subject Effect                        cow
+                                       Estimation Method                    REML
+                                       Residual Variance Method          Profile
+                                       Fixed Effects SE Method       Model-Based
+                                       Degrees of Freedom Method  Between-Within
+
+                                                Class Level Information            
+
+                                     Class       Levels  Values                    
+                                     --------  --------  --------------------------
+                                     cow             12  1 2 3 4 5 6 7 8 9 10 11 12
+                                     diet             3  1 3 2                     
+                                     weekcat          6  1 2 3 4 5 6               
+
+                                                      Dimensions           
+
+                                            Covariance Parameters         2
+                                            Columns in X                  5
+                                            Columns in Z                  0
+                                            Subjects                     12
+                                            Max Obs per Subject           6
+
+                                                Number of Observations          
+
+                                       Number of Observations Read            72
+                                       Number of Observations Used            72
+                                       Number of Observations Not Used         0
+
+                                                   Iteration History                 
+
+                                  Iteration  Evaluations  -2 Res Log Like   Criterion
+                                  ---------  -----------  ---------------  ----------
+                                          0            1     -74.85947296            
+                                          1            2    -110.28541851  0.41275156
+                                          2            1    -146.39767826  0.00554845
+                                          3            1    -146.98427383  0.00037808
+                                          4            1    -147.03744392  0.00000109
+                                          5            1    -147.03759293  0.00000000
+
+                                               Convergence criteria met.
+
+
+                                             Covariance Parameter Estimates                 
+
+                            Cov Parm  Subject   Estimate  Standard Error   Z Value      Pr Z
+                            --------  --------  --------  --------------  --------  --------
+                            AR(1)     cow         0.8718         0.05122     17.02    <.0001
+                            Residual             0.02026        0.007514      2.70    0.0035
+
+                                              Estimated R Matrix for cow 1                    
+
+                               Row      Col1      Col2      Col3      Col4      Col5      Col6
+                          --------  --------  --------  --------  --------  --------  --------
+                                 1   0.02026   0.01766   0.01540   0.01343   0.01170   0.01020
+                                 2   0.01766   0.02026   0.01766   0.01540   0.01343   0.01170
+                                 3   0.01540   0.01766   0.02026   0.01766   0.01540   0.01343
+                                 4   0.01343   0.01540   0.01766   0.02026   0.01766   0.01540
+                                 5   0.01170   0.01343   0.01540   0.01766   0.02026   0.01766
+                                 6   0.01020   0.01170   0.01343   0.01540   0.01766   0.02026
+
+                                        Estimated R Correlation Matrix for cow 1              
+
+                               Row      Col1      Col2      Col3      Col4      Col5      Col6
+                          --------  --------  --------  --------  --------  --------  --------
+                                 1    1.0000    0.8718    0.7600    0.6626    0.5776    0.5036
+                                 2    0.8718    1.0000    0.8718    0.7600    0.6626    0.5776
+                                 3    0.7600    0.8718    1.0000    0.8718    0.7600    0.6626
+                                 4    0.6626    0.7600    0.8718    1.0000    0.8718    0.7600
+                                 5    0.5776    0.6626    0.7600    0.8718    1.0000    0.8718
+                                 6    0.5036    0.5776    0.6626    0.7600    0.8718    1.0000
+
+                                                     Fit Statistics          
+
+                                           -2 Res Log Likelihood       -147.0
+                                           AIC (Smaller is Better)     -143.0
+                                           AICC (Smaller is Better)    -142.9
+                                           BIC (Smaller is Better)     -142.1
+
+                                            Null Model Likelihood Ratio Test
+
+                                                  DF  Chi-Square  Pr > ChiSq
+                                            --------  ----------  ----------
+                                                   1       72.18      <.0001
+
+                                              Solution for Fixed Effects                                        
+
+       Effect     diet      Estimate  Standard Error        DF   t Value  Pr > |t|     Alpha     Lower     Upper
+       ---------  --------  --------  --------------  --------  --------  --------  --------  --------  --------
+       Intercept              3.5922         0.06778         9     53.00    <.0001      0.05    3.4388    3.7455
+       diet       1          -0.1003         0.08687         9     -1.15    0.2782      0.05   -0.2968   0.09626
+       diet       3          0.06183         0.08687         9      0.71    0.4947      0.05   -0.1347    0.2583
+       diet       2                0               .         .         .         .         .         .         .
+       week                 -0.03143        0.008188        59     -3.84    0.0003      0.05  -0.04782  -0.01505
+
+                                             Type 3 Tests of Fixed Effects          
+
+                                    Effect      Num DF    Den DF   F Value    Pr > F
+                                    --------  --------  --------  --------  --------
+                                    diet             2         9      1.77    0.2242
+                                    week             1        59     14.74    0.0003
+
+                                                   The Jenner System            10:07 Wednesday, December 16, 2026     5
+
+                                                  The Mixed Procedure
+                                                   Model Information                   
+
+                                Data Set                                      WORK.TEMP
+                                Dependent Variable                              protein
+                                Covariance Structure       Heterogeneous Autoregressive
+                                Subject Effect                                      cow
+                                Estimation Method                                  REML
+                                Residual Variance Method                           None
+                                Fixed Effects SE Method                     Model-Based
+                                Degrees of Freedom Method                Between-Within
+
+                                                Class Level Information            
+
+                                     Class       Levels  Values                    
+                                     --------  --------  --------------------------
+                                     cow             12  1 2 3 4 5 6 7 8 9 10 11 12
+                                     diet             3  1 3 2                     
+                                     weekcat          6  1 2 3 4 5 6               
+
+                                                      Dimensions           
+
+                                            Covariance Parameters         7
+                                            Columns in X                  5
+                                            Columns in Z                  0
+                                            Subjects                     12
+                                            Max Obs per Subject           6
+
+                                                Number of Observations          
+
+                                       Number of Observations Read            72
+                                       Number of Observations Used            72
+                                       Number of Observations Not Used         0
+
+                                                   Iteration History                   
+
+                                 Iteration  Evaluations  -2 Res Log Like      Criterion
+                                 ---------  -----------  ---------------  -------------
+                                         0            1     -74.85947296               
+                                         1            2     134.15160033   422.88466192
+                                         2            1     127.21338892  1630.62549875
+                                         3            1     119.96007758   691.75652440
+                                         4            1     112.12397557   260.26798702
+                                         5            1     103.20970535   150.29417429
+                                         6            1      92.27814597    98.80345769
+                                         7            1      77.45783802    66.51998708
+                                         8            1      54.63735558    41.08600528
+                                         9            1      12.84600498    19.49527471
+                                        10            1     -91.90338634     0.79428023
+                                        11            2    -122.06050382     6.72472568
+                                        12            1    -126.20541968     0.53013478
+                                        13            1    -130.53577582     0.53938207
+                                        14            1    -137.15801680     0.09274626
+                                        15            2    -145.30395002     0.01819318
+                                        16            1    -148.39217980     0.00663587
+                                        17            1    -149.38033050     0.00027051
+                                        18            1    -149.41836346     0.00000047
+                                        19            1    -149.41842795     0.00000000
+
+                                               Convergence criteria met.
+
+
+                                             Covariance Parameter Estimates                 
+
+                            Cov Parm  Subject   Estimate  Standard Error   Z Value      Pr Z
+                            --------  --------  --------  --------------  --------  --------
+                            Var(1)    cow        0.01826        0.007455      2.45    0.0072
+                            Var(2)    cow        0.01590        0.006688      2.38    0.0087
+                            Var(3)    cow        0.01363        0.006171      2.21    0.0136
+                            Var(4)    cow        0.01888        0.008204      2.30    0.0107
+                            Var(5)    cow        0.02049        0.009316      2.20    0.0139
+                            Var(6)    cow        0.02438         0.01062      2.29    0.0109
+                            ARH(1)    cow         0.8607         0.05464     15.75    <.0001
+
+                                              Estimated R Matrix for cow 1                    
+
+                               Row      Col1      Col2      Col3      Col4      Col5      Col6
+                          --------  --------  --------  --------  --------  --------  --------
+                                 1   0.01826   0.01467   0.01169   0.01184   0.01061  0.009966
+                                 2   0.01467   0.01590   0.01267   0.01284   0.01151   0.01081
+                                 3   0.01169   0.01267   0.01363   0.01381   0.01238   0.01162
+                                 4   0.01184   0.01284   0.01381   0.01888   0.01693   0.01589
+                                 5   0.01061   0.01151   0.01238   0.01693   0.02049   0.01924
+                                 6  0.009966   0.01081   0.01162   0.01589   0.01924   0.02438
+
+                                        Estimated R Correlation Matrix for cow 1              
+
+                               Row      Col1      Col2      Col3      Col4      Col5      Col6
+                          --------  --------  --------  --------  --------  --------  --------
+                                 1    1.0000    0.8607    0.7408    0.6376    0.5488    0.4724
+                                 2    0.8607    1.0000    0.8607    0.7408    0.6376    0.5488
+                                 3    0.7408    0.8607    1.0000    0.8607    0.7408    0.6376
+                                 4    0.6376    0.7408    0.8607    1.0000    0.8607    0.7408
+                                 5    0.5488    0.6376    0.7408    0.8607    1.0000    0.8607
+                                 6    0.4724    0.5488    0.6376    0.7408    0.8607    1.0000
+
+                                                     Fit Statistics          
+
+                                           -2 Res Log Likelihood       -149.4
+                                           AIC (Smaller is Better)     -135.4
+                                           AICC (Smaller is Better)    -133.6
+                                           BIC (Smaller is Better)     -132.0
+
+                                            Null Model Likelihood Ratio Test
+
+                                                  DF  Chi-Square  Pr > ChiSq
+                                            --------  ----------  ----------
+                                                   6       74.56      <.0001
+
+                                              Solution for Fixed Effects                                        
+
+       Effect     diet      Estimate  Standard Error        DF   t Value  Pr > |t|     Alpha     Lower     Upper
+       ---------  --------  --------  --------------  --------  --------  --------  --------  --------  --------
+       Intercept              3.5877         0.06186         9     58.00    <.0001      0.05    3.4478    3.7276
+       diet       1         -0.08598         0.07983         9     -1.08    0.3095      0.05   -0.2666   0.09460
+       diet       3          0.04554         0.07983         9      0.57    0.5823      0.05   -0.1350    0.2261
+       diet       2                0               .         .         .         .         .         .         .
+       week                 -0.03143        0.008623        59     -3.65    0.0006      0.05  -0.04869  -0.01418
+
+                                             Type 3 Tests of Fixed Effects          
+
+                                    Effect      Num DF    Den DF   F Value    Pr > F
+                                    --------  --------  --------  --------  --------
+                                    diet             2         9      1.40    0.2956
+                                    week             1        59     13.29    0.0006
+
+                                                   The Jenner System            10:07 Wednesday, December 16, 2026     6
+
+                                                  The Mixed Procedure
+                                                   Model Information               
+
+                                     Data Set                              FINAL.Q3
+                                     Dependent Variable                     protein
+                                     Covariance Structure       Variance Components
+                                     Subject Effect                             cow
+                                     Estimation Method                         REML
+                                     Residual Variance Method               Profile
+                                     Fixed Effects SE Method            Model-Based
+                                     Degrees of Freedom Method          Containment
+
+                                                Class Level Information            
+
+                                     Class       Levels  Values                    
+                                     --------  --------  --------------------------
+                                     cow             12  1 2 3 4 5 6 7 8 9 10 11 12
+                                     diet             3  1 2 3                     
+
+                                                       Dimensions            
+
+                                           Covariance Parameters            2
+                                           Columns in X                     5
+                                           Columns in Z per Subject         1
+                                           Subjects                        12
+                                           Max Obs per Subject              6
+
+                                                Number of Observations          
+
+                                       Number of Observations Read            72
+                                       Number of Observations Used            72
+                                       Number of Observations Not Used         0
+
+                                                   Iteration History                 
+
+                                  Iteration  Evaluations  -2 Res Log Like   Criterion
+                                  ---------  -----------  ---------------  ----------
+                                          0            1     -74.85947296            
+                                          1            1    -155.74719727  0.00000000
+
+                                               Convergence criteria met.
+
+
+                                             Covariance Parameter Estimates
+
+                                             Cov Parm   Subject   Estimate
+                                             ---------  --------  --------
+                                             Intercept  cow        0.01592
+                                             Residual             0.003000
+
+                                                     Fit Statistics          
+
+                                           -2 Res Log Likelihood       -155.7
+                                           AIC (Smaller is Better)     -151.7
+                                           AICC (Smaller is Better)    -151.6
+                                           BIC (Smaller is Better)     -150.8
+
+                                              Estimated V Matrix for cow 1                    
+
+                               Row      Col1      Col2      Col3      Col4      Col5      Col6
+                          --------  --------  --------  --------  --------  --------  --------
+                                 1  0.018924  0.015924  0.015924  0.015924  0.015924  0.015924
+                                 2  0.015924  0.018924  0.015924  0.015924  0.015924  0.015924
+                                 3  0.015924  0.015924  0.018924  0.015924  0.015924  0.015924
+                                 4  0.015924  0.015924  0.015924  0.018924  0.015924  0.015924
+                                 5  0.015924  0.015924  0.015924  0.015924  0.018924  0.015924
+                                 6  0.015924  0.015924  0.015924  0.015924  0.015924  0.018924
+
+                                        Estimated V Correlation Matrix for cow 1              
+
+                               Row      Col1      Col2      Col3      Col4      Col5      Col6
+                          --------  --------  --------  --------  --------  --------  --------
+                                 1  1.000000  0.841494  0.841494  0.841494  0.841494  0.841494
+                                 2  0.841494  1.000000  0.841494  0.841494  0.841494  0.841494
+                                 3  0.841494  0.841494  1.000000  0.841494  0.841494  0.841494
+                                 4  0.841494  0.841494  0.841494  1.000000  0.841494  0.841494
+                                 5  0.841494  0.841494  0.841494  0.841494  1.000000  0.841494
+                                 6  0.841494  0.841494  0.841494  0.841494  0.841494  1.000000
+
+                                              Solution for Fixed Effects                                        
+
+       Effect     diet      Estimate  Standard Error        DF   t Value  Pr > |t|     Alpha     Lower     Upper
+       ---------  --------  --------  --------------  --------  --------  --------  --------  --------  --------
+       Intercept              3.6371         0.06543         9     55.59    <.0001      0.05    3.4891    3.7851
+       diet       1          -0.1357         0.09062        59     -1.50    0.1396      0.05   -0.3170   0.04564
+       diet       2         -0.04889         0.09062        59     -0.54    0.5916      0.05   -0.2302    0.1324
+       diet       3                0               .         .         .         .         .         .         .
+       week                 -0.03068        0.003779        59     -8.12    <.0001      0.05  -0.03824  -0.02312
+
+                                             Type 3 Tests of Fixed Effects          
+
+                                    Effect      Num DF    Den DF   F Value    Pr > F
+                                    --------  --------  --------  --------  --------
+                                    diet             2        59      1.15    0.3236
+                                    week             1        59     65.90    <.0001
+
+                                                   The Jenner System            10:07 Wednesday, December 16, 2026     7
+
+                                                  The Mixed Procedure
+                                                   Model Information                       
+
+                             Data Set                                             WORK.TEMP
+                             Dependent Variable                                     protein
+                             Covariance Structures      Variance Components, Autoregressive
+                             Subject Effect                                             cow
+                             Estimation Method                                         REML
+                             Residual Variance Method                               Profile
+                             Fixed Effects SE Method                            Model-Based
+                             Degrees of Freedom Method                          Containment
+
+                                                Class Level Information            
+
+                                     Class       Levels  Values                    
+                                     --------  --------  --------------------------
+                                     cow             12  1 2 3 4 5 6 7 8 9 10 11 12
+                                     weekcat          6  1 2 3 4 5 6               
+
+                                                       Dimensions            
+
+                                           Covariance Parameters            3
+                                           Columns in X                     4
+                                           Columns in Z per Subject         1
+                                           Subjects                        12
+                                           Max Obs per Subject              6
+
+                                                Number of Observations          
+
+                                       Number of Observations Read            72
+                                       Number of Observations Used            72
+                                       Number of Observations Not Used         0
+
+                                                   Iteration History                 
+
+                                  Iteration  Evaluations  -2 Res Log Like   Criterion
+                                  ---------  -----------  ---------------  ----------
+                                          0            1     -74.85947296            
+                                          1            3    -150.67965485  0.03808939
+                                          2            1    -154.55692711  0.04033598
+                                          3            2    -155.95028010  0.00944132
+                                          4            1    -157.27725381  0.00005004
+                                          5            1    -157.28419626  0.00000006
+                                          6            1    -157.28420543  0.00000000
+
+                                               Convergence criteria met.
+
+
+                                             Covariance Parameter Estimates
+
+                                             Cov Parm   Subject   Estimate
+                                             ---------  --------  --------
+                                             Intercept  cow        0.01594
+                                             AR(1)      cow         0.2182
+                                             Residual             0.003302
+
+                                              Estimated R Matrix for cow 1                    
+
+                               Row      Col1      Col2      Col3      Col4      Col5      Col6
+                          --------  --------  --------  --------  --------  --------  --------
+                                 1  0.003302  0.000720  0.000157  0.000034  0.000007  0.000002
+                                 2  0.000720  0.003302  0.000720  0.000157  0.000034  0.000007
+                                 3  0.000157  0.000720  0.003302  0.000720  0.000157  0.000034
+                                 4  0.000034  0.000157  0.000720  0.003302  0.000720  0.000157
+                                 5  0.000007  0.000034  0.000157  0.000720  0.003302  0.000720
+                                 6  0.000002  0.000007  0.000034  0.000157  0.000720  0.003302
+
+                                        Estimated R Correlation Matrix for cow 1              
+
+                               Row      Col1      Col2      Col3      Col4      Col5      Col6
+                          --------  --------  --------  --------  --------  --------  --------
+                                 1    1.0000    0.2182   0.04762   0.01039  0.002268  0.000495
+                                 2    0.2182    1.0000    0.2182   0.04762   0.01039  0.002268
+                                 3   0.04762    0.2182    1.0000    0.2182   0.04762   0.01039
+                                 4   0.01039   0.04762    0.2182    1.0000    0.2182   0.04762
+                                 5  0.002268   0.01039   0.04762    0.2182    1.0000    0.2182
+                                 6  0.000495  0.002268   0.01039   0.04762    0.2182    1.0000
+
+                                                     Fit Statistics          
+
+                                           -2 Res Log Likelihood       -157.3
+                                           AIC (Smaller is Better)     -151.3
+                                           AICC (Smaller is Better)    -150.9
+                                           BIC (Smaller is Better)     -149.8
+
+                                              Estimated V Matrix for cow 1                    
+
+                               Row      Col1      Col2      Col3      Col4      Col5      Col6
+                          --------  --------  --------  --------  --------  --------  --------
+                                 1  0.019244  0.016663  0.016100  0.015977  0.015950  0.015944
+                                 2  0.016663  0.019244  0.016663  0.016100  0.015977  0.015950
+                                 3  0.016100  0.016663  0.019244  0.016663  0.016100  0.015977
+                                 4  0.015977  0.016100  0.016663  0.019244  0.016663  0.016100
+                                 5  0.015950  0.015977  0.016100  0.016663  0.019244  0.016663
+                                 6  0.015944  0.015950  0.015977  0.016100  0.016663  0.019244
+
+                                        Estimated V Correlation Matrix for cow 1              
+
+                               Row      Col1      Col2      Col3      Col4      Col5      Col6
+                          --------  --------  --------  --------  --------  --------  --------
+                                 1  1.000000  0.865876  0.836608  0.830221  0.828827  0.828523
+                                 2  0.865876  1.000000  0.865876  0.836608  0.830221  0.828827
+                                 3  0.836608  0.865876  1.000000  0.865876  0.836608  0.830221
+                                 4  0.830221  0.836608  0.865876  1.000000  0.865876  0.836608
+                                 5  0.828827  0.830221  0.836608  0.865876  1.000000  0.865876
+                                 6  0.828523  0.828827  0.830221  0.836608  0.865876  1.000000
+
+                                              Solution for Fixed Effects                                   
+
+            Effect     Estimate  Standard Error        DF   t Value  Pr > |t|     Alpha     Lower     Upper
+            ---------  --------  --------------  --------  --------  --------  --------  --------  --------
+            Intercept    3.5890         0.06643         9     54.03    <.0001      0.05    3.4388    3.7393
+            diet1      -0.08845         0.09145        59     -0.97    0.3374      0.05   -0.2714   0.09455
+            diet3       0.05048         0.09145        59      0.55    0.5831      0.05   -0.1325    0.2335
+            week       -0.03086        0.004339        59     -7.11    <.0001      0.05  -0.03954  -0.02218
+
+                                             Type 3 Tests of Fixed Effects          
+
+                                    Effect      Num DF    Den DF   F Value    Pr > F
+                                    --------  --------  --------  --------  --------
+                                    diet1            1        59      0.94    0.3374
+                                    diet3            1        59      0.30    0.5831
+                                    week             1        59     50.60    <.0001

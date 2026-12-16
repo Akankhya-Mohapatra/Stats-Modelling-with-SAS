@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_q2_glimmix_titanic",
+  "source_file": "Q2.sas",
+  "source_blob_sha": "a9a6e48d97dc5108416d73c180fa2f305e9b9fa0",
+  "source_commit": "81a39ecf815a9307620e77ee5d7a4509539019d9",
+  "notes": "the PROC GLIMMIX step only (lines 20-24 of Q2.sas); stand-in Titanic rows"
+}

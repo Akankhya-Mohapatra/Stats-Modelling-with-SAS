@@ -1,0 +1,329 @@
+                                                   The Jenner System            10:07 Wednesday, December 16, 2026     1
+
+                                                   The GLM Procedure
+                                                Class Level Information                    
+
+                            Class              Levels  Values                              
+                            ---------------  --------  ------------------------------------
+                            ASSESSMENT_NBHD         4  Berkley Brookland Wakefield Kalorama
+                            CNDTN                   3  Fair Good Average                   
+
+                                         Number of Observations Read        80
+                                         Number of Observations Used        80
+
+
+                                                   The Jenner System            10:07 Wednesday, December 16, 2026     2
+
+                                                   The GLM Procedure
+                                              Dependent Variable: logPrice                     
+
+                                                        Sum of                                 
+                         Source                 DF     Squares  Mean Square   F Value    Pr > F
+                         ---------------  --------  ----------  -----------  --------  --------
+                         Model                   9  4.25593119   0.47288124    231.09    <.0001
+                         Error                  68  0.11384951   0.00167426                    
+                         Corrected Total        77  4.36978070                                 
+
+                                      R-Square  Coeff Var  Root MSE  logPrice Mean
+                                      --------  ---------  --------  -------------
+                                      0.973946   0.312332  0.040918       13.10071
+
+                        Source                 DF  Type III SS  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        ROOMS                   1   0.02806613   0.02806613     16.76    0.0001
+                        CNDTN                   1   0.02973869   0.02973869     17.76    <.0001
+                        ASSESSMENT_NBHD         2   0.00094219   0.00047110      0.28    0.7556
+                        BEDRM                   0   0.00000000            .         .         .
+                        AYB                     1   0.00057049   0.00057049      0.34    0.5613
+                        EYB                     1   0.00011439   0.00011439      0.07    0.7946
+                        STORIES                 0   0.00000000            .         .         .
+                        KITCHENS                1   0.00003289   0.00003289      0.02    0.8889
+                        FIREPLACES              0   0.00000000            .         .         .
+                        LANDAREA                1   0.00506047   0.00506047      3.02    0.0866
+                        SQUARE                  1   3.47995549   3.47995549   2078.51    <.0001
+                        BATHRM                  0   0.00000000            .         .         .
+
+                                                  Standard                                                        
+      Parameter                       Estimate       Error   t Value  Pr > |t|  95% Confidence Limits             
+      -------------------------  -------------  ----------  --------  --------  ---------------------  -----------
+      Intercept                  11.85146586 B  0.35600377     33.29    <.0001            11.14107139  12.56186033
+      ROOMS                       0.01330411    0.00324942      4.09    0.0001             0.00682000   0.01978822
+      CNDTN Fair                 -0.00779453 B  0.01410175     -0.55    0.5823            -0.03593413   0.02034506
+      CNDTN Good                  0.03930619 B  0.01313338      2.99    0.0038             0.01309894   0.06551345
+      CNDTN Average               0.00000000 B           .         .         .                                    
+      ASSESSMENT_NBHD Berkley     0.18816154 B  0.01329347     14.15    <.0001             0.16163482   0.21468825
+      ASSESSMENT_NBHD Brookland   0.06594617 B  0.01327178      4.97    <.0001             0.03946274   0.09242961
+      ASSESSMENT_NBHD Wakefield   0.13414472 B  0.01301847     10.30    <.0001             0.10816677   0.16012266
+      ASSESSMENT_NBHD Kalorama    0.00000000 B           .         .         .                                    
+      BEDRM                       0.00000000 B           .         .         .                                    
+      AYB                         0.00033973    0.00058199      0.58    0.5613            -0.00082162   0.00150108
+      EYB                        -0.00014481    0.00055399     -0.26    0.7946            -0.00125029   0.00096067
+      STORIES                     0.00000000 B           .         .         .                                    
+      KITCHENS                   -0.00246248    0.01756907     -0.14    0.8889            -0.03752101   0.03259606
+      FIREPLACES                  0.00000000 B           .         .         .                                    
+      LANDAREA                    0.00000967    0.00000556      1.74    0.0866            -0.00000143   0.00002077
+      SQUARE                      0.00030938    0.00000679     45.59    <.0001             0.00029584   0.00032292
+      BATHRM                      0.00000000 B           .         .         .                                    
+
+ NOTE: The X'X matrix has been found to be singular, and a generalized inverse was used to solve the normal equations.
+       Terms whose estimates are followed by the letter 'B' are not uniquely estimable.
+
+
+                                                   The Jenner System            10:07 Wednesday, December 16, 2026     3
+
+                                                   The GLM Procedure
+                                                Class Level Information                    
+
+                            Class              Levels  Values                              
+                            ---------------  --------  ------------------------------------
+                            ASSESSMENT_NBHD         4  Berkley Brookland Wakefield Kalorama
+                            CNDTN                   3  Fair Good Average                   
+
+                                         Number of Observations Read        80
+                                         Number of Observations Used        80
+
+
+                                                   The Jenner System            10:07 Wednesday, December 16, 2026     4
+
+                                                   The GLM Procedure
+                                              Dependent Variable: logPrice                     
+
+                                                        Sum of                                 
+                         Source                 DF     Squares  Mean Square   F Value    Pr > F
+                         ---------------  --------  ----------  -----------  --------  --------
+                         Model                   9  4.25593119   0.47288124    231.09    <.0001
+                         Error                  68  0.11384951   0.00167426                    
+                         Corrected Total        77  4.36978070                                 
+
+                                      R-Square  Coeff Var  Root MSE  logPrice Mean
+                                      --------  ---------  --------  -------------
+                                      0.973946   0.312332  0.040918       13.10071
+
+                        Source                 DF  Type III SS  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        ROOMS                   1   0.02806613   0.02806613     16.76    0.0001
+                        CNDTN                   1   0.02973869   0.02973869     17.76    <.0001
+                        ASSESSMENT_NBHD         2   0.00094219   0.00047110      0.28    0.7556
+                        BEDRM                   0   0.00000000            .         .         .
+                        AYB                     1   0.00057049   0.00057049      0.34    0.5613
+                        EYB                     1   0.00011439   0.00011439      0.07    0.7946
+                        STORIES                 0   0.00000000            .         .         .
+                        KITCHENS                1   0.00003289   0.00003289      0.02    0.8889
+                        FIREPLACES              0   0.00000000            .         .         .
+                        LANDAREA                1   0.00506047   0.00506047      3.02    0.0866
+                        SQUARE                  1   3.47995549   3.47995549   2078.51    <.0001
+                        BATHRM                  0   0.00000000            .         .         .
+
+                                                                    Standard                    
+                        Parameter                       Estimate       Error   t Value  Pr > |t|
+                        -------------------------  -------------  ----------  --------  --------
+                        Intercept                  11.85146586 B  0.35600377     33.29    <.0001
+                        ROOMS                       0.01330411    0.00324942      4.09    0.0001
+                        CNDTN Fair                 -0.00779453 B  0.01410175     -0.55    0.5823
+                        CNDTN Good                  0.03930619 B  0.01313338      2.99    0.0038
+                        CNDTN Average               0.00000000 B           .         .         .
+                        ASSESSMENT_NBHD Berkley     0.18816154 B  0.01329347     14.15    <.0001
+                        ASSESSMENT_NBHD Brookland   0.06594617 B  0.01327178      4.97    <.0001
+                        ASSESSMENT_NBHD Wakefield   0.13414472 B  0.01301847     10.30    <.0001
+                        ASSESSMENT_NBHD Kalorama    0.00000000 B           .         .         .
+                        BEDRM                       0.00000000 B           .         .         .
+                        AYB                         0.00033973    0.00058199      0.58    0.5613
+                        EYB                        -0.00014481    0.00055399     -0.26    0.7946
+                        STORIES                     0.00000000 B           .         .         .
+                        KITCHENS                   -0.00246248    0.01756907     -0.14    0.8889
+                        FIREPLACES                  0.00000000 B           .         .         .
+                        LANDAREA                    0.00000967    0.00000556      1.74    0.0866
+                        SQUARE                      0.00030938    0.00000679     45.59    <.0001
+                        BATHRM                      0.00000000 B           .         .         .
+
+ NOTE: The X'X matrix has been found to be singular, and a generalized inverse was used to solve the normal equations.
+       Terms whose estimates are followed by the letter 'B' are not uniquely estimable.
+
+
+                                                   The Jenner System            10:07 Wednesday, December 16, 2026     5
+
+
+                                                  The LOESS Procedure
+
+                                              Independent Variable Scaling
+                                                 Scaling applied: None
+
+                                               Statistic            pred
+
+                                               Minimum Value    12.62799
+                                               Maximum Value    13.56845
+
+                                              Dependent Variable: dsresid
+
+                                              Optimal Smoothing Criterion
+
+                                                AICC    Smoothing Parameter
+
+                                             0.39177                0.24375
+
+                                          Selected Smoothing Parameter: 0.244
+                                              Dependent Variable: dsresid
+
+                                                      Fit Summary
+
+                                      Fit Method                          kd Tree
+                                      Blending                             Linear
+                                      Number of Observations                   80
+                                      Number of Fitting Points                 33
+                                      kd Tree Bucket Size                       3
+                                      Degree of Local Polynomials               1
+                                      Smoothing Parameter                 0.24375
+                                      Points in Local Neighborhood             19
+                                      Residual Sum of Squares            32.88068
+                                      Trace[L]                            8.72940
+                                      GCV                                 0.00647
+                                      AICC                                0.39177
+                                      AICC1                              31.80791
+                                      Delta1                             69.75599
+                                      Delta2                             68.93114
+                                      Equivalent Number of Parameters     7.21480
+                                      Lookup Degrees of Freedom          70.59071
+                                      Residual Standard Error             0.68656
+
+
+                                                   The Jenner System            10:07 Wednesday, December 16, 2026     6
+
+                                                   The GLM Procedure
+                                                Class Level Information                    
+
+                            Class              Levels  Values                              
+                            ---------------  --------  ------------------------------------
+                            ASSESSMENT_NBHD         4  Berkley Brookland Wakefield Kalorama
+                            CNDTN                   3  Fair Good Average                   
+
+                                         Number of Observations Read        80
+                                         Number of Observations Used        80
+
+
+                                                   The Jenner System            10:07 Wednesday, December 16, 2026     7
+
+                                                   The GLM Procedure
+                                              Dependent Variable: logPrice                     
+
+                                                        Sum of                                 
+                         Source                 DF     Squares  Mean Square   F Value    Pr > F
+                         ---------------  --------  ----------  -----------  --------  --------
+                         Model                   9  4.25593119   0.47288124    231.09    <.0001
+                         Error                  68  0.11384951   0.00167426                    
+                         Corrected Total        77  4.36978070                                 
+
+                                      R-Square  Coeff Var  Root MSE  logPrice Mean
+                                      --------  ---------  --------  -------------
+                                      0.973946   0.312332  0.040918       13.10071
+
+                        Source                 DF  Type III SS  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        ROOMS                   1   0.02806613   0.02806613     16.76    0.0001
+                        CNDTN                   1   0.02973869   0.02973869     17.76    <.0001
+                        ASSESSMENT_NBHD         2   0.00094219   0.00047110      0.28    0.7556
+                        BEDRM                   0   0.00000000            .         .         .
+                        AYB                     1   0.00057049   0.00057049      0.34    0.5613
+                        EYB                     1   0.00011439   0.00011439      0.07    0.7946
+                        STORIES                 0   0.00000000            .         .         .
+                        KITCHENS                1   0.00003289   0.00003289      0.02    0.8889
+                        FIREPLACES              0   0.00000000            .         .         .
+                        LANDAREA                1   0.00506047   0.00506047      3.02    0.0866
+                        SQUARE                  1   3.47995549   3.47995549   2078.51    <.0001
+                        BATHRM                  0   0.00000000            .         .         .
+
+                                                  Standard                                                        
+      Parameter                       Estimate       Error   t Value  Pr > |t|  95% Confidence Limits             
+      -------------------------  -------------  ----------  --------  --------  ---------------------  -----------
+      Intercept                  11.85146586 B  0.35600377     33.29    <.0001            11.14107139  12.56186033
+      ROOMS                       0.01330411    0.00324942      4.09    0.0001             0.00682000   0.01978822
+      CNDTN Fair                 -0.00779453 B  0.01410175     -0.55    0.5823            -0.03593413   0.02034506
+      CNDTN Good                  0.03930619 B  0.01313338      2.99    0.0038             0.01309894   0.06551345
+      CNDTN Average               0.00000000 B           .         .         .                                    
+      ASSESSMENT_NBHD Berkley     0.18816154 B  0.01329347     14.15    <.0001             0.16163482   0.21468825
+      ASSESSMENT_NBHD Brookland   0.06594617 B  0.01327178      4.97    <.0001             0.03946274   0.09242961
+      ASSESSMENT_NBHD Wakefield   0.13414472 B  0.01301847     10.30    <.0001             0.10816677   0.16012266
+      ASSESSMENT_NBHD Kalorama    0.00000000 B           .         .         .                                    
+      BEDRM                       0.00000000 B           .         .         .                                    
+      AYB                         0.00033973    0.00058199      0.58    0.5613            -0.00082162   0.00150108
+      EYB                        -0.00014481    0.00055399     -0.26    0.7946            -0.00125029   0.00096067
+      STORIES                     0.00000000 B           .         .         .                                    
+      KITCHENS                   -0.00246248    0.01756907     -0.14    0.8889            -0.03752101   0.03259606
+      FIREPLACES                  0.00000000 B           .         .         .                                    
+      LANDAREA                    0.00000967    0.00000556      1.74    0.0866            -0.00000143   0.00002077
+      SQUARE                      0.00030938    0.00000679     45.59    <.0001             0.00029584   0.00032292
+      BATHRM                      0.00000000 B           .         .         .                                    
+
+ NOTE: The X'X matrix has been found to be singular, and a generalized inverse was used to solve the normal equations.
+       Terms whose estimates are followed by the letter 'B' are not uniquely estimable.
+
+
+                                                   The Jenner System            10:07 Wednesday, December 16, 2026     8
+
+                                                   The GLM Procedure
+                                                Class Level Information                    
+
+                            Class              Levels  Values                              
+                            ---------------  --------  ------------------------------------
+                            ASSESSMENT_NBHD         4  Brookland Kalorama Wakefield Berkley
+                            CNDTN                   3  Fair Good Average                   
+
+                                         Number of Observations Read        80
+                                         Number of Observations Used        80
+
+
+                                                   The Jenner System            10:07 Wednesday, December 16, 2026     9
+
+                                                   The GLM Procedure
+                                              Dependent Variable: logPrice                     
+
+                                                        Sum of                                 
+                         Source                 DF     Squares  Mean Square   F Value    Pr > F
+                         ---------------  --------  ----------  -----------  --------  --------
+                         Model                   9  4.25593119   0.47288124    231.09    <.0001
+                         Error                  68  0.11384951   0.00167426                    
+                         Corrected Total        77  4.36978070                                 
+
+                                      R-Square  Coeff Var  Root MSE  logPrice Mean
+                                      --------  ---------  --------  -------------
+                                      0.973946   0.312332  0.040918       13.10071
+
+                        Source                 DF  Type III SS  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        ROOMS                   1   0.02806613   0.02806613     16.76    0.0001
+                        CNDTN                   1   0.02973869   0.02973869     17.76    <.0001
+                        ASSESSMENT_NBHD         2   0.00094219   0.00047110      0.28    0.7556
+                        BEDRM                   0   0.00000000            .         .         .
+                        AYB                     1   0.00057049   0.00057049      0.34    0.5613
+                        EYB                     1   0.00011439   0.00011439      0.07    0.7946
+                        STORIES                 0   0.00000000            .         .         .
+                        KITCHENS                1   0.00003289   0.00003289      0.02    0.8889
+                        FIREPLACES              0   0.00000000            .         .         .
+                        LANDAREA                1   0.00506047   0.00506047      3.02    0.0866
+                        SQUARE                  1   3.47995549   3.47995549   2078.51    <.0001
+                        BATHRM                  0   0.00000000            .         .         .
+
+                                                  Standard                                                        
+      Parameter                       Estimate       Error   t Value  Pr > |t|  95% Confidence Limits             
+      -------------------------  -------------  ----------  --------  --------  ---------------------  -----------
+      Intercept                  12.03962739 B  0.35550332     33.87    <.0001            11.33023156  12.74902323
+      ROOMS                       0.01330411    0.00324942      4.09    0.0001             0.00682000   0.01978822
+      CNDTN Fair                 -0.00779453 B  0.01410175     -0.55    0.5823            -0.03593413   0.02034506
+      CNDTN Good                  0.03930619 B  0.01313338      2.99    0.0038             0.01309894   0.06551345
+      CNDTN Average               0.00000000 B           .         .         .                                    
+      ASSESSMENT_NBHD Brookland  -0.12221536 B  0.01296634     -9.43    <.0001            -0.14808928  -0.09634144
+      ASSESSMENT_NBHD Kalorama   -0.18816154 B  0.01329347    -14.15    <.0001            -0.21468825  -0.16163482
+      ASSESSMENT_NBHD Wakefield  -0.05401682 B  0.01342097     -4.02    0.0001            -0.08079795  -0.02723569
+      ASSESSMENT_NBHD Berkley     0.00000000 B           .         .         .                                    
+      BEDRM                       0.00000000 B           .         .         .                                    
+      AYB                         0.00033973    0.00058199      0.58    0.5613            -0.00082162   0.00150108
+      EYB                        -0.00014481    0.00055399     -0.26    0.7946            -0.00125029   0.00096067
+      STORIES                     0.00000000 B           .         .         .                                    
+      KITCHENS                   -0.00246248    0.01756907     -0.14    0.8889            -0.03752101   0.03259606
+      FIREPLACES                  0.00000000 B           .         .         .                                    
+      LANDAREA                    0.00000967    0.00000556      1.74    0.0866            -0.00000143   0.00002077
+      SQUARE                      0.00030938    0.00000679     45.59    <.0001             0.00029584   0.00032292
+      BATHRM                      0.00000000 B           .         .         .                                    
+
+ NOTE: The X'X matrix has been found to be singular, and a generalized inverse was used to solve the normal equations.
+       Terms whose estimates are followed by the letter 'B' are not uniquely estimable.
+

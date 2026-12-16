@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_q4_survival",
+  "source_file": "Q4.sas",
+  "source_blob_sha": "b4e4a20a07f807260b1c80939dae9db677983650",
+  "source_commit": "81a39ecf815a9307620e77ee5d7a4509539019d9",
+  "notes": "Q4.sas from the dose_cat step (line 39) onward; stand-in survival rows"
+}
